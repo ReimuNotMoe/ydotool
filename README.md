@@ -118,6 +118,10 @@ Debian-based:
 RHEL-based:
 
     sudo dnf install scdoc
+
+SLES/openSUSE:
+
+    sudo zypper install scdoc
 ## Troubleshooting
 ### Custom keyboard layouts
 Currently, ydotool does not recognize if the user is using a custom keyboard layout. In order to comfortably use ydotool alongside a custom keyboard layout, the user could use one of the following fixes/workarounds:
